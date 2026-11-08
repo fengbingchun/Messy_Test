@@ -9,6 +9,9 @@ namespace internal {
 
 } // namesapce common
 
+// C++23
+int test_if_consteval();
+int test_multidimensional_subscript_operator();
 int test_deducing_this();
 
 int test_attributes();
