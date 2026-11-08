@@ -179,6 +179,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\funset.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\future.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\if.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\if_consteval.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\inheritance.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\initializer_list.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\init_list.cpp" />
