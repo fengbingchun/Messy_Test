@@ -157,6 +157,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\enum.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\enum_class.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\exception.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\expected.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\explicit.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\exponential_distribution.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\extern.cpp" />
@@ -166,6 +167,8 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\filesystem.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\fill.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\final.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\flat_map.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\flat_set.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\for.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\format.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\forward.cpp" />
