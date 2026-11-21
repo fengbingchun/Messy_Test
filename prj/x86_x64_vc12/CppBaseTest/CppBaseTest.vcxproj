@@ -181,6 +181,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\function_pointers.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\funset.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\future.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\generator.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\if.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\if_consteval.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\inheritance.cpp" />
@@ -202,6 +203,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\lock_guard.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\lvalue_rvalue.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\map.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\mdspan.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\memory.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\memory_alignment.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\memory_locking.cpp" />

@@ -10,6 +10,8 @@ namespace internal {
 } // namesapce common
 
 // C++23
+int test_mdspan();
+int test_generator();
 int test_flat_set();
 int test_flat_multiset();
 int test_flat_map();
