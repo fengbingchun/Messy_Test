@@ -227,6 +227,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\pair.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\parallel_stl.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\polymorphism.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\print.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\priority_queue.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\queue.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\ranges.cpp" />
@@ -247,8 +248,10 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\sort1.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\source_location.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\span.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\spanstream.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\sstream.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\stack.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\stacktrace.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\standard_template_library.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\static.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\static_assert.cpp" />
