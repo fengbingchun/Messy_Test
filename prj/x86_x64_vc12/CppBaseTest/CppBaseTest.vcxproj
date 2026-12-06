@@ -257,6 +257,7 @@
     <ClCompile Include="..\..\..\demo\CppBaseTest\static_assert.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\static_cast.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\static_inline.cpp" />
+    <ClCompile Include="..\..\..\demo\CppBaseTest\stdfloat.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\string.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\string_view.cpp" />
     <ClCompile Include="..\..\..\demo\CppBaseTest\struct.cpp" />

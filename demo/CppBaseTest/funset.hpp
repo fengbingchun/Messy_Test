@@ -10,6 +10,7 @@ namespace internal {
 } // namesapce common
 
 // C++23
+int test_stdfloat();
 int test_stacktrace();
 int test_spanstream();
 int test_print();
